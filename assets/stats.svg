@@ -1,0 +1,34 @@
+<svg width="800" height="400" viewBox="0 0 800 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="400" rx="12" fill="#0d1117" />
+
+  <!-- Left Card: Radar bahasa -->
+  <rect x="16" y="16" width="350" height="286" rx="10" fill="#0b0f14" stroke="#30363d" stroke-width="1" />
+  <text x="34" y="42" fill="#2dd4bf" font-size="14" font-weight="600" font-family="Segoe UI, Ubuntu, sans-serif">Radar bahasa</text>
+  <polygon points="190.0,142.5 211.4,158.0 203.2,183.2 176.8,183.2 168.6,158.0" fill="none" stroke="#1f2937" stroke-width="1" />
+  <polygon points="190.0,120.0 232.8,151.1 216.5,201.4 163.5,201.4 147.2,151.1" fill="none" stroke="#1f2937" stroke-width="1" />
+  <polygon points="190.0,97.5 254.2,144.1 229.7,219.6 150.3,219.6 125.8,144.1" fill="none" stroke="#1f2937" stroke-width="1" />
+  <polygon points="190.0,75.0 275.6,137.2 242.9,237.8 137.1,237.8 104.4,137.2" fill="none" stroke="#1f2937" stroke-width="1" />
+  <line x1="190.0" y1="165.0" x2="190.0" y2="75.0" stroke="#1f2937" stroke-width="1" />
+  <line x1="190.0" y1="165.0" x2="275.6" y2="137.2" stroke="#1f2937" stroke-width="1" />
+  <line x1="190.0" y1="165.0" x2="242.9" y2="237.8" stroke="#1f2937" stroke-width="1" />
+  <line x1="190.0" y1="165.0" x2="137.1" y2="237.8" stroke="#1f2937" stroke-width="1" />
+  <line x1="190.0" y1="165.0" x2="104.4" y2="137.2" stroke="#1f2937" stroke-width="1" />
+  <text x="34" y="286" fill="#94a3b8" font-size="11" font-family="Segoe UI, Ubuntu, sans-serif">Proporsi kode per bahasa, skala akar kuadrat</text>
+
+  <!-- Right Card: Bahasa utama -->
+  <rect x="382" y="16" width="402" height="286" rx="10" fill="#0b0f14" stroke="#30363d" stroke-width="1" />
+  <text x="405" y="42" fill="#2dd4bf" font-size="14" font-weight="600" font-family="Segoe UI, Ubuntu, sans-serif">Bahasa utama</text>
+  <text x="405" y="140" fill="#94a3b8" font-size="12" font-family="Segoe UI, Ubuntu, sans-serif">Menunggu pembaruan dari GitHub Actions...</text>
+  <text x="405" y="286" fill="#94a3b8" font-size="11" font-family="Segoe UI, Ubuntu, sans-serif">Diperbarui otomatis oleh GitHub Actions</text>
+
+  <!-- Bottom Card: Metrics -->
+  <rect x="16" y="314" width="768" height="70" rx="10" fill="#0b0f14" stroke="#30363d" stroke-width="1" />
+  <text x="36" y="338" fill="#cbd5e1" font-size="12" font-family="Segoe UI, Ubuntu, sans-serif">Repositori</text>
+  <text x="36" y="368" fill="#2dd4bf" font-size="22" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">1</text>
+
+  <text x="292" y="338" fill="#cbd5e1" font-size="12" font-family="Segoe UI, Ubuntu, sans-serif">Pull request</text>
+  <text x="292" y="368" fill="#2dd4bf" font-size="22" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">0</text>
+
+  <text x="548" y="338" fill="#cbd5e1" font-size="12" font-family="Segoe UI, Ubuntu, sans-serif">Bintang diterima</text>
+  <text x="548" y="368" fill="#2dd4bf" font-size="22" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">0</text>
+</svg>
